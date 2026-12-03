@@ -2215,5 +2215,26 @@
         ],
         "score": 9,
         "headings": []
+    },
+    "2026-12-03": {
+        "topics": [
+            "TSMC 2nm N2 process node GAAFET nanosheet yield status 2026",
+            "NVIDIA Blackwell architecture NVLink interconnect bandwidth scaling limitations",
+            "advanced packaging chiplets hybrid bonding thermal management 2026",
+            "multi-agent LLM systems enterprise orchestration memory sharing frameworks",
+            "vLLM continuous batching PagedAttention optimizations for sparse mixture of experts models",
+            "semiconductor equipment capital expenditure trends ASML EUV lithography market outlook",
+            "SystemVerilog assertions formal verification deadlock detection methodologies",
+            "the philosophy of constraints in creative engineering and systems architecture"
+        ],
+        "score": 10,
+        "headings": [
+            "\u00a7 Semiconductor Industry",
+            "\u00a7 AI Hardware",
+            "\u00a7 Digital Design Concept",
+            "\u00a7 Systems Thinking",
+            "\u00a7 Finance Pulse",
+            "\u00a7 Quote of the Day"
+        ]
     }
 }
