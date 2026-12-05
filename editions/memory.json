@@ -2236,5 +2236,26 @@
             "\u00a7 Finance Pulse",
             "\u00a7 Quote of the Day"
         ]
+    },
+    "2026-12-05": {
+        "topics": [
+            "Intel 18A process node RibbonFET backside power delivery manufacturing yield status 2026",
+            "Apple M5 chip architecture unified memory bandwidth and neural engine performance metrics",
+            "High bandwidth memory HBM4 stacking standards thermal dissipation silicon interposer design",
+            "production grade multi agent LLM framework state synchronization and conflict resolution",
+            "tensor parallel pipeline parallel LLM inference latency optimization dynamic load balancing",
+            "semiconductor equipment spending outlook lithography and etch tool demand 2027",
+            "asynchronous clock domain crossing verification protocols SystemVerilog assertion strategies",
+            "the architecture of calm technology designing ambient interfaces for minimal cognitive load"
+        ],
+        "score": 10,
+        "headings": [
+            "\u00a7 Semiconductor Industry",
+            "\u00a7 AI Hardware",
+            "\u00a7 Digital Design Concept",
+            "\u00a7 Systems Thinking",
+            "\u00a7 Finance Pulse",
+            "\u00a7 Quote of the Day"
+        ]
     }
 }
