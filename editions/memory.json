@@ -2341,5 +2341,26 @@
             "\u00a7 Finance Pulse",
             "\u00a7 Quote of the Day"
         ]
+    },
+    "2026-12-10": {
+        "topics": [
+            "sub-nanometer gate-all-around forksheet and complementary FET CFET integration challenges 2026",
+            "glass substrate core advanced packaging for high performance computing chiplets thermal reliability",
+            "carbon nanotube field effect transistor CNTFET scalable manufacturing progress 2026",
+            "distributed multi-agent LLM active inference and free energy principle orchestration frameworks",
+            "graph neural network based speculative decoding acceleration for large language model serving",
+            "semiconductor capital equipment spending forecast wafer fab equipment WFE market trends 2027",
+            "SystemVerilog functional safety ISO 26262 metric-driven verification for automotive SoCs",
+            "the architecture of legibility designing systems that reveal their internal state for intuitive debugging"
+        ],
+        "score": 8,
+        "headings": [
+            "\u00a7 Semiconductor Industry",
+            "\u00a7 AI Hardware",
+            "\u00a7 Digital Design Concept",
+            "\u00a7 Systems Thinking",
+            "\u00a7 Finance Pulse",
+            "\u00a7 Quote of the Day"
+        ]
     }
 }
