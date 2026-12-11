@@ -2362,5 +2362,26 @@
             "\u00a7 Finance Pulse",
             "\u00a7 Quote of the Day"
         ]
+    },
+    "2026-12-11": {
+        "topics": [
+            "atomic layer deposition high-k dielectrics for sub-nanometer gate-all-around nanosheet transistors 2026",
+            "optical neural networks photonic integrated circuit scaling and waveguide loss mitigation 2027",
+            "backside power delivery network backside contact resistance thermal limits advanced packaging",
+            "multi-agent LLM decentralized swarm intelligence synchronization and vector database state consistency",
+            "mixture of experts speculative decoding KV cache memory footprint reduction hardware acceleration",
+            "semiconductor industry equipment manufacturer capital expenditure wafer fab equipment outlook 2027",
+            "SystemVerilog formal verification bounded model checking for complex pipelined processors",
+            "the architecture of friction designing intentional structural resistance in complex software systems"
+        ],
+        "score": 10,
+        "headings": [
+            "\u00a7 Semiconductor Industry",
+            "\u00a7 AI Hardware",
+            "\u00a7 Digital Design Concept",
+            "\u00a7 Systems Thinking",
+            "\u00a7 Finance Pulse",
+            "\u00a7 Quote of the Day"
+        ]
     }
 }
