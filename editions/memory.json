@@ -2425,5 +2425,26 @@
             "\u00a7 Finance Pulse",
             "\u00a7 Quote of the Day"
         ]
+    },
+    "2026-12-17": {
+        "topics": [
+            "spin-orbit torque MRAM SOT-MRAM perpendicular magnetic anisotropy scaling 2027",
+            "high numerical aperture EUV lithography anamorphic optics flare mitigation and resist sensitivity",
+            "chiplet microfluidic cooling integrated liquid channels backside power delivery thermal management",
+            "decentralized multi-agent LLM consensus protocols Byzantine fault tolerance in swarm robotics",
+            "tensor parallel pipeline execution memory footprint optimization for trillion parameter transformer models",
+            "semiconductor lithography equipment market share ASML Canon Nikon advanced node capital expenditure 2027",
+            "UVM register abstraction layer RAL backdoor access optimization and asynchronous register synchronization verification",
+            "the architecture of resonance designing sympathetic organizational structures that amplify feedback loops"
+        ],
+        "score": 9,
+        "headings": [
+            "\u00a7 Semiconductor Industry",
+            "\u00a7 AI Hardware",
+            "\u00a7 Digital Design Concept",
+            "\u00a7 Systems Thinking",
+            "\u00a7 Finance Pulse",
+            "\u00a7 Quote of the Day"
+        ]
     }
 }
