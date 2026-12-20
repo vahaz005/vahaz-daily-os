@@ -2467,5 +2467,26 @@
             "\u00a7 Finance Pulse",
             "\u00a7 Quote of the Day"
         ]
+    },
+    "2026-12-20": {
+        "topics": [
+            "backside power delivery network BSPDN buried power rail routing advanced nodes 2027",
+            "die-to-wafer hybrid bonding copper-to-copper pitch scaling advanced packaging 2027",
+            "gallium oxide Ga2O3 ultra-wide bandgap power semiconductor device physics",
+            "inference serving infrastructure continuous batchingPagedAttention vLLM hardware optimization",
+            "decentralized multi-agent reinforcement learning communication protocols and zero-shot task transfer",
+            "semiconductor wafer fab equipment WFE spending forecast capital expenditure foundry logic memory 2027",
+            "SystemVerilog assertions SVA advanced temporal operators and property verification best practices",
+            "the architecture of legibility designing transparent technical systems and comprehensible interfaces"
+        ],
+        "score": 10,
+        "headings": [
+            "\u00a7 Semiconductor Industry",
+            "\u00a7 AI Hardware",
+            "\u00a7 Digital Design Concept",
+            "\u00a7 Systems Thinking",
+            "\u00a7 Finance Pulse",
+            "\u00a7 Quote of the Day"
+        ]
     }
 }
