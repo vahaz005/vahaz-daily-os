@@ -2509,5 +2509,26 @@
             "\u00a7 Finance Pulse",
             "\u00a7 Quote of the Day"
         ]
+    },
+    "2026-12-23": {
+        "topics": [
+            "gate-all-around nanosheet transistor electrical characterization and parasitic capacitance extraction 2027",
+            "glass substrate interposers for advanced semiconductor packaging warpage control and high density interconnects",
+            "sub-1nm semiconductor node scaling material science breakthroughs 2D transition metal dichalcogenides 2027",
+            "decentralized multi-agent LLM systems federated memory alignment and context sharing mechanisms",
+            "heterogeneous AI inference hardware co-design tensor processing units and processing-in-memory architectures",
+            "semiconductor equipment capital expenditure outlook wafer fab equipment WFE spending 2027 foundry memory",
+            "SystemVerilog constrained random testbench generation architectural patterns and coverage optimization",
+            "the architecture of constraints designing antifragile engineering systems through intentional limitations"
+        ],
+        "score": 9,
+        "headings": [
+            "\u00a7 Semiconductor Industry",
+            "\u00a7 AI Hardware",
+            "\u00a7 Digital Design Concept",
+            "\u00a7 Systems Thinking",
+            "\u00a7 Finance Pulse",
+            "\u00a7 Quote of the Day"
+        ]
     }
 }
